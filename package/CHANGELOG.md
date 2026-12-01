@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 1.2.0
 - Storage search: typing a tag's name ("ore", "food"...; any case, with or without the plural s) shows the chests with that tag, like picking it in the Filter, plus any other chest holding an item with that name. / Busca do Storage: digitar o nome de uma tag ("ore", "food"...; maiúscula ou minúscula, com ou sem o s do plural) mostra os baús com essa tag, como escolher no Filter, mais qualquer outro baú com um item desse nome.
 

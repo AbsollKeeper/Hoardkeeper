@@ -7,7 +7,7 @@ Mod para Valheim (BepInEx, client-side): todos os baús ao seu redor numa janela
 For players, see [package/README.md](package/README.md). That file is also the Thunderstore page.
 Para jogadores, veja [package/README.md](package/README.md).
 
-Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/Hoardkeeper/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4948) · [GitHub Releases](https://github.com/Felihens/Hoardkeeper/releases)
+Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/Hoardkeeper/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4948) · [GitHub Releases](https://github.com/AbsollKeeper/Hoardkeeper/releases)
 
 ## Building
 
