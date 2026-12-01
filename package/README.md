@@ -12,7 +12,7 @@ Every chest around you in one window. Sort, stack, restock, tag and name your ch
 
 **Storage window** (Shift + F, or the *Storage* button next to your inventory)
 - Shows every chest within 50 m in a grid, two or more side by side, with the game's own chest slots. Drag, split and Ctrl + click work as in a normal chest.
-- **Search box:** items that match light up, and the rest fade. Chests holding the item move to the top.
+- **Search box:** items that match light up, and the rest fade. Chests holding the item move to the top. Typing a tag's name ("ore", "food"...) shows the chests with that tag, plus any other chest holding an item with that name.
 - **Right-click an item** to light up that item in every chest and see how many you have in total. Those chests move to the top too.
 - **Left-side commands:**
   - *Sort all*
@@ -105,7 +105,7 @@ Todos os baús ao seu redor numa janela só. Organize, empilhe, reabasteça, mar
 
 **Janela Storage** (Shift + F, ou o botão *Storage* ao lado do inventário)
 - Mostra todos os baús a até 50 m numa grade, dois ou mais lado a lado, com os próprios espaços de baú do jogo. Arrastar, dividir e Ctrl + clique funcionam como num baú normal.
-- **Busca:** os itens que combinam acendem e o resto fica apagado. Os baús que têm o item sobem para o topo.
+- **Busca:** os itens que combinam acendem e o resto fica apagado. Os baús que têm o item sobem para o topo. Digitar o nome de uma tag ("ore", "food"...) mostra os baús com essa tag, mais qualquer outro baú com um item desse nome.
 - **Clique direito num item** acende esse item em todos os baús e mostra quantos você tem no total. Esses baús também sobem para o topo.
 - **Comandos à esquerda:**
   - *Sort all*: organiza todos.

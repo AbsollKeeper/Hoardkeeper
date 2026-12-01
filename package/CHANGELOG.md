@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.0
+- Storage search: typing a tag's name ("ore", "food"...; any case, with or without the plural s) shows the chests with that tag, like picking it in the Filter, plus any other chest holding an item with that name. / Busca do Storage: digitar o nome de uma tag ("ore", "food"...; maiúscula ou minúscula, com ou sem o s do plural) mostra os baús com essa tag, como escolher no Filter, mais qualquer outro baú com um item desse nome.
+
 ## 1.1.2
 - Splitting a stack (Shift + click) with the Storage window open no longer freezes the game for about 2 seconds. / Dividir uma pilha (Shift + clique) com a janela de Storage aberta não trava mais o jogo por uns 2 segundos.
 - The Storage window is lighter: each chest is redrawn only when its contents, the search or the dragged item change. / A janela de Storage ficou mais leve: cada baú só é redesenhado quando o conteúdo, a busca ou o item arrastado mudam.

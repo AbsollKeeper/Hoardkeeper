@@ -363,7 +363,27 @@ namespace Hoardkeeper
 
         private static bool Passes(Section s)
         {
-            return _tagFilter == null || (s.c != null && Tags.Of(s.c).Contains(_tagFilter));
+            if (_tagFilter != null && (s.c == null || !Tags.Of(s.c).Contains(_tagFilter))) return false;
+            string typed = SearchTag();
+            // the chests with that tag, and also any other chest holding an item with that name ("fish" in an untagged chest)
+            return typed == null || (s.c != null && (Tags.Of(s.c).Contains(typed) || (!s.skipped && Holds(s, Filter()))));
+        }
+
+        // A tag's name typed in the search box works like picking that tag in the Filter (the user, 2026-11-30:
+        // "ore" or "food" shows the chests with that tag), plus the chests holding an item that matches the text.
+        // The whole word, any case, with or without the plural s.
+        private static string _typedFor, _typedTag;
+        private static string SearchTag()
+        {
+            string f = _chosen != null ? "" : Filter();
+            if (f == _typedFor) return _typedTag;
+            _typedFor = f; _typedTag = null;
+            if (f.Length < 2) return null;
+            foreach (string t in Tags.All)
+                if (string.Equals(t, f, StringComparison.OrdinalIgnoreCase) || string.Equals(t, f + "s", StringComparison.OrdinalIgnoreCase)
+                    || (f.EndsWith("s", StringComparison.OrdinalIgnoreCase) && string.Equals(t, f.Substring(0, f.Length - 1), StringComparison.OrdinalIgnoreCase)))
+                { _typedTag = t; break; }
+            return _typedTag;
         }
 
         // ------------------------------------------------------------ move notices, under your bag
